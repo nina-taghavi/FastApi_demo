@@ -1,0 +1,24 @@
+### Register
+POST http://127.0.0.1:8000/auth/register?username=alice&password=secret
+Accept: application/json
+
+<> 2025-08-28T182715.200.json
+<> 2025-08-28T182639.404.json
+
+### Login
+POST http://127.0.0.1:8000/auth/login
+Content-Type: application/x-www-form-urlencoded
+
+username=alice&password=secret
+
+#{
+#  "access_token": "XXX",
+#  "token_type": "bearer"
+#}
+
+### Get current user
+GET http://127.0.0.1:8000/users/me
+Authorization: Bearer XXX
+
+<> 2025-08-28T184051.200.json
+

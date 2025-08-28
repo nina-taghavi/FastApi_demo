@@ -1,3 +1,5 @@
 .venv
 .idea
 users.json
+test/rest-api-1.http
+__pycache__
